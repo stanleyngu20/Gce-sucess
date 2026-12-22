@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GCE Success - GCE O Level and A Level, Cameroon</title>
+<meta name="description" content="PDF notes, past papers with solutions, live classes, quiz and contest for GCE O Level and A Level students in Cameroon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:#0B6B49}a:hover{color:#074D35}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+</style>
+</head>
+<body>
+<div style="width:100%;min-height:100vh;background:#F6F3EA;color:#1D2A38;font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.7">
+
+<!-- Top bar -->
+<div style="background:#0E1A2B;padding:16px 32px">
+<div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<button type="button" onclick="App.goHome()" aria-label="Back to the home screen" style="background:none;border:0;padding:0;cursor:pointer;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;letter-spacing:-0.01em;color:#FFFFFF">GCE <span style="color:#F2B01E">Success</span></button>
+<a href="https://wa.me/237688240275?text=Hello%2C%20I%20want%20to%20join%20GCE%20Success" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;background:#F2B01E;color:#14202E;font-size:15px;font-weight:600;border-radius:10px;text-decoration:none">Join on WhatsApp</a>
+</div>
+</div>
+
+<!-- Room bar -->
+<div id="roombar" hidden>
+<div style="background:#FFFFFF;border-bottom:1px solid #E2DCCB;padding:16px 32px">
+<div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+<button type="button" onclick="App.goBack()" style="min-height:44px;padding:0 20px;border:2px solid #14202E;border-radius:10px;background:#FFFFFF;color:#14202E;font-family:inherit;font-weight:600;font-size:15px;cursor:pointer">← Back</button>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-0.01em"><span id="roomTitle"></span></div>
+</div>
+</div>
+</div>
+
+<!-- HOME -->
+<section data-view="home">
+<div style="position:relative;overflow:hidden;background:#0E1A2B;padding:80px 32px 104px">
+<div style="position:absolute;right:-160px;top:-160px;width:520px;height:520px;border-radius:50%;border:1px solid #243A57"></div>
+<div style="position:absolute;right:-60px;top:-60px;width:320px;height:320px;border-radius:50%;border:1px solid #243A57"></div>
+<div style="position:relative;max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 460px;min-width:0">
+<div style="color:#F2B01E;font-weight:600;letter-spacing:0.14em;font-size:13px;line-height:1.4">GCE O LEVEL AND A LEVEL · CAMEROON</div>
+<h1 style="margin:20px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(36px,5.4vw,58px);line-height:1.08;letter-spacing:-0.025em;color:#FFFFFF;text-wrap:balance">Pass your GCE with clear notes, real past papers and a teacher on WhatsApp.</h1>
+<p style="margin:28px 0 0;font-size:20px;line-height:1.65;color:#C9D3DE;max-width:540px;text-wrap:pretty">Complete PDF notes, past papers with step-by-step solutions and mock exams, made by a working GCE teacher. Pay with Mobile Money and start the same day.</p>
+<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:16px">
+<button type="button" onclick="App.goPlans()" style="min-height:54px;padding:0 32px;border:0;background:#F2B01E;color:#14202E;font-family:inherit;font-size:16px;font-weight:600;border-radius:10px;cursor:pointer">See the plans</button>
+<button type="button" onclick="App.goAssistant()" style="min-height:54px;padding:0 32px;border:2px solid #5C7189;background:transparent;color:#FFFFFF;font-family:inherit;font-size:16px;font-weight:600;border-radius:10px;cursor:pointer">Ask a question</button>
+</div>
+</div>
+<div style="flex:1 1 340px;min-width:0;background:#16263B;border:1px solid #2A3E58;border-radius:20px;padding:36px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;line-height:1.3;color:#FFFFFF">What you get</div>
+<div style="margin-top:24px;display:flex;flex-direction:column;gap:20px;color:#E4EAF0;font-size:17px;line-height:1.55">
+<div style="display:flex;gap:16px"><span style="flex:none;min-width:30px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#F2B01E">01</span><span>Full course notes in PDF, chapter by chapter</span></div>
+<div style="display:flex;gap:16px"><span style="flex:none;min-width:30px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#F2B01E">02</span><span>Past papers with worked solutions, step by step</span></div>
+<div style="display:flex;gap:16px"><span style="flex:none;min-width:30px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#F2B01E">03</span><span>Mock exams in the GCE format</span></div>
+<div style="display:flex;gap:16px"><span style="flex:none;min-width:30px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#F2B01E">04</span><span>A WhatsApp group where you can ask your teacher</span></div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="padding:96px 32px 48px">
+<div style="max-width:1120px;margin:0 auto">
+<div style="color:#0B6B49;font-weight:600;letter-spacing:0.14em;font-size:13px;line-height:1.4">EXPLORE</div>
+<h2 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-0.02em;text-wrap:balance">Choose where to go</h2>
+<p style="margin:16px 0 0;font-size:19px;line-height:1.65;color:#51606F;max-width:560px">Each room opens on its own screen, so you only see what you need.</p>
+<div style="margin-top:48px;display:flex;flex-wrap:wrap;gap:24px">
+<div id="list-tiles" style="display:contents"></div>
+</div>
+</div>
+</div>
+
+<div style="padding:72px 32px 96px">
+<div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div data-picture-slot="" style="flex:0 1 340px;width:340px;max-width:100%;aspect-ratio:4 / 5;background:#DDD6C2;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#51606F;font-size:15px">Teacher photo</div>
+<div style="flex:1 1 440px;min-width:0">
+<div style="color:#0B6B49;font-weight:600;letter-spacing:0.14em;font-size:13px;line-height:1.4">YOUR TEACHER</div>
+<h2 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.15;letter-spacing:-0.02em;text-wrap:balance">Taught by a teacher who prepares GCE candidates every year</h2>
+<p style="margin:24px 0 0;color:#2B3948;font-size:19px;line-height:1.7;text-wrap:pretty">Stanley Ngu teaches Physics, Mathematics and Computer Science for the GCE O Level and A Level in Douala.</p>
+<p style="margin:16px 0 0;color:#51606F;font-size:17px;line-height:1.75;text-wrap:pretty">Every note and every solution is written the way it is taught in class: simple language, no step skipped, in the style of the Cameroon GCE.</p>
+</div>
+</div>
+</div>
+
+<div style="background:#0E1A2B;padding:72px 32px 40px;color:#FFFFFF">
+<div style="max-width:1120px;margin:0 auto;text-align:center">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.15;letter-spacing:-0.02em">Ready to start revising?</h2>
+<p style="margin:16px 0 0;font-size:19px;line-height:1.65;color:#C9D3DE">Message us and we add you to your class group today.</p>
+<a href="https://wa.me/237688240275?text=Hello%2C%20I%20want%20to%20join%20GCE%20Success" style="margin-top:32px;display:inline-flex;align-items:center;min-height:54px;padding:0 36px;background:#F2B01E;color:#14202E;font-size:16px;font-weight:600;border-radius:10px;text-decoration:none">Join on WhatsApp</a>
+<div style="margin-top:56px;padding-top:24px;border-top:1px solid #243A57;color:#B9C4D0;font-size:14px;line-height:1.6">WhatsApp <span data-cfg="waDisplay">+237 688 24 02 75</span> · Douala, Cameroon · School year 2026-2027</div>
+</div>
+</div>
+</section>
+
+<!-- ROOM: Plans -->
+<section data-view="plans" hidden>
+<div style="padding:64px 32px 96px">
+<div style="max-width:1120px;margin:0 auto">
+<p style="margin:0;font-size:20px;line-height:1.65;color:#51606F;max-width:600px">One payment gives you access for the whole school year 2026-2027.</p>
+<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
+
+<div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border:1px solid #E2DCCB;border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:24px;box-shadow:0 1px 2px rgba(14,26,43,0.06),0 12px 32px rgba(14,26,43,0.06)">
+<div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-0.01em">O Level Pass</div>
+<div style="margin-top:6px;color:#51606F;font-size:16px">Form 3, Form 4 and Form 5</div>
+</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-0.02em"><span data-cfg="price">10,000</span> <span style="font-size:20px;font-weight:500;color:#51606F;letter-spacing:0">FCFA / year</span></div>
+<div style="display:flex;flex-direction:column;gap:14px;font-size:16px;line-height:1.55;color:#2B3948">
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#0B6B49"></span><span>Notes for all O Level subjects</span></div>
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#0B6B49"></span><span>Past papers with solutions</span></div>
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#0B6B49"></span><span>Mock exams each term</span></div>
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#0B6B49"></span><span>WhatsApp group with your teacher</span></div>
+</div>
+<a href="https://wa.me/237688240275?text=Hello%2C%20I%20want%20the%20O%20Level%20Pass" style="margin-top:auto;display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;background:#0E1A2B;color:#FFFFFF;font-size:16px;font-weight:600;border-radius:10px;text-decoration:none">Join O Level Pass</a>
+</div>
+
+<div style="flex:1 1 320px;min-width:0;background:#0E1A2B;color:#FFFFFF;border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:24px;box-shadow:0 16px 40px rgba(14,26,43,0.28)">
+<div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-0.01em">A Level Pass</span><span style="background:#F2B01E;color:#14202E;font-weight:600;font-size:12px;letter-spacing:0.08em;padding:5px 12px;border-radius:999px">MOST COMPLETE</span></div>
+<div style="margin-top:6px;color:#C9D3DE;font-size:16px">Lower Sixth and Upper Sixth</div>
+</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-0.02em"><span data-cfg="price">10,000</span> <span style="font-size:20px;font-weight:500;color:#C9D3DE;letter-spacing:0">FCFA / year</span></div>
+<div style="display:flex;flex-direction:column;gap:14px;font-size:16px;line-height:1.55;color:#E4EAF0">
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#F2B01E"></span><span>Notes for all A Level subjects</span></div>
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#F2B01E"></span><span>Past papers 2021 to 2026 with solutions</span></div>
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#F2B01E"></span><span>Pre-mock and mock exams, Papers 1, 2 and 3</span></div>
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#F2B01E"></span><span>WhatsApp group with your teacher</span></div>
+</div>
+<a href="https://wa.me/237688240275?text=Hello%2C%20I%20want%20the%20A%20Level%20Pass" style="margin-top:auto;display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;background:#F2B01E;color:#14202E;font-size:16px;font-weight:600;border-radius:10px;text-decoration:none">Join A Level Pass</a>
+</div>
+
+<div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border:1px solid #E2DCCB;border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:24px;box-shadow:0 1px 2px rgba(14,26,43,0.06),0 12px 32px rgba(14,26,43,0.06)">
+<div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-0.01em">Single guide</div>
+<div style="margin-top:6px;color:#51606F;font-size:16px">One chapter, no subscription</div>
+</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-0.02em"><span data-cfg="guidePrice">1,500</span> <span style="font-size:20px;font-weight:500;color:#51606F;letter-spacing:0">FCFA</span></div>
+<div style="display:flex;flex-direction:column;gap:14px;font-size:16px;line-height:1.55;color:#2B3948">
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#0B6B49"></span><span>Physics Mechanics, O Level</span></div>
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#0B6B49"></span><span>20-page revision guide in PDF</span></div>
+<div style="display:flex;gap:12px"><span style="flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:#0B6B49"></span><span>Delivered on WhatsApp after payment</span></div>
+</div>
+<a href="https://wa.me/237688240275?text=Hello%2C%20I%20want%20the%20Physics%20Mechanics%20guide" style="margin-top:auto;display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;background:#0E1A2B;color:#FFFFFF;font-size:16px;font-weight:600;border-radius:10px;text-decoration:none">Get the guide</a>
+</div>
+</div>
+
+<div style="margin-top:96px;color:#0B6B49;font-weight:600;letter-spacing:0.14em;font-size:13px;line-height:1.4">HOW IT WORKS</div>
+<h2 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.15;letter-spacing:-0.02em">Join in 3 steps</h2>
+<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 280px;min-width:0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:56px;line-height:1;color:#0B6B49">1</div><div style="margin-top:16px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;line-height:1.3">Choose your plan</div><div style="margin-top:8px;color:#51606F;font-size:16px;line-height:1.7">Pick O Level Pass, A Level Pass or a single guide.</div></div>
+<div style="flex:1 1 280px;min-width:0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:56px;line-height:1;color:#0B6B49">2</div><div style="margin-top:16px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;line-height:1.3">Pay with Mobile Money</div><div style="margin-top:8px;color:#51606F;font-size:16px;line-height:1.7">Send the amount by MTN MoMo to <span data-cfg="momo">676 06 14 83</span> or by Orange Money to <span data-cfg="om">688 24 02 75</span>.</div></div>
+<div style="flex:1 1 280px;min-width:0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:56px;line-height:1;color:#0B6B49">3</div><div style="margin-top:16px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;line-height:1.3">Send the receipt on WhatsApp</div><div style="margin-top:8px;color:#51606F;font-size:16px;line-height:1.7">You are added to your class group and receive your first PDFs right away.</div></div>
+</div>
+
+<div style="margin-top:96px;color:#0B6B49;font-weight:600;letter-spacing:0.14em;font-size:13px;line-height:1.4">FAQ</div>
+<h2 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.15;letter-spacing:-0.02em">Questions</h2>
+<div style="margin-top:32px;max-width:800px;display:flex;flex-direction:column;gap:12px">
+<details style="background:#FFFFFF;border:1px solid #E2DCCB;border-radius:14px;padding:20px 24px"><summary style="font-weight:600;font-size:17px;line-height:1.5;min-height:28px">Who is this for?</summary><p style="margin:12px 0 0;color:#51606F;font-size:16px;line-height:1.7">GCE O Level students in Forms 3 to 5 and A Level students in Lower and Upper Sixth, in English-speaking sections.</p></details>
+<details style="background:#FFFFFF;border:1px solid #E2DCCB;border-radius:14px;padding:20px 24px"><summary style="font-weight:600;font-size:17px;line-height:1.5;min-height:28px">How do I pay?</summary><p style="margin:12px 0 0;color:#51606F;font-size:16px;line-height:1.7">By MTN MoMo or Orange Money. Send the amount, then share the receipt on WhatsApp.</p></details>
+<details style="background:#FFFFFF;border:1px solid #E2DCCB;border-radius:14px;padding:20px 24px"><summary style="font-weight:600;font-size:17px;line-height:1.5;min-height:28px">How long do I have access?</summary><p style="margin:12px 0 0;color:#51606F;font-size:16px;line-height:1.7">For the whole school year 2026-2027.</p></details>
+<details style="background:#FFFFFF;border:1px solid #E2DCCB;border-radius:14px;padding:20px 24px"><summary style="font-weight:600;font-size:17px;line-height:1.5;min-height:28px">Can I see a sample first?</summary><p style="margin:12px 0 0;color:#51606F;font-size:16px;line-height:1.7">Yes. Message us on WhatsApp and we send you a free sample chapter.</p></details>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ROOM: Live classes -->
+<section data-view="live" hidden>
+<div style="padding:64px 32px 96px">
+<div style="max-width:720px;margin:0 auto">
+<p style="margin:0;font-size:20px;line-height:1.65;color:#2B3948;text-wrap:pretty">Weekly live sessions with your teacher. Ask your questions and solve past questions together.</p>
+<div style="margin-top:40px;background:#0E1A2B;color:#FFFFFF;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:16px;box-shadow:0 16px 40px rgba(14,26,43,0.28)">
+<div style="background:#16263B;border-radius:12px;padding:18px 20px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.3">O Level</div><div style="margin-top:2px;color:#C9D3DE;font-size:16px">Schedule announced soon</div></div>
+<div style="background:#16263B;border-radius:12px;padding:18px 20px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.3">A Level</div><div style="margin-top:2px;color:#C9D3DE;font-size:16px">Schedule announced soon</div></div>
+<a href="https://wa.me/237688240275?text=Hello%2C%20I%20want%20to%20reserve%20a%20seat%20in%20the%20live%20classes" style="margin-top:8px;display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;background:#F2B01E;color:#14202E;font-size:16px;font-weight:600;border-radius:10px;text-decoration:none">Reserve a seat on WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ROOM: PDF courses -->
+<section data-view="pdf" hidden>
+<div style="padding:64px 32px 96px">
+<div style="max-width:960px;margin:0 auto">
+<p style="margin:0;font-size:20px;line-height:1.65;color:#2B3948;max-width:640px;text-wrap:pretty">Complete notes, chapter by chapter, with worked examples, written for the Cameroon GCE. Choose your level to see every subject.</p>
+<div style="margin-top:40px;display:flex;gap:12px;flex-wrap:wrap">
+<button type="button" id="pbtnO" onclick="App.pdfO()">O Level</button>
+<button type="button" id="pbtnA" onclick="App.pdfA()">A Level</button>
+</div>
+<div id="pdfsubj" hidden>
+<div style="margin-top:32px;color:#0B6B49;font-weight:600;letter-spacing:0.14em;font-size:13px;line-height:1.4"><span id="pdfLevelName"></span> · TAP YOUR SUBJECT</div>
+<div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px">
+<div id="list-pdfSubjects" style="display:contents"></div>
+</div>
+<p style="margin:24px 0 0;color:#51606F;font-size:15px;line-height:1.65">Tapping a subject opens WhatsApp with your request already written.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ROOM: Exercises -->
+<section data-view="exercises" hidden>
+<div style="padding:64px 32px 96px">
+<div style="max-width:720px;margin:0 auto">
+<p style="margin:0;font-size:20px;line-height:1.65;color:#2B3948;text-wrap:pretty">Practise, then check yourself. Each correction explains every step instead of only giving the answer.</p>
+<div style="margin-top:40px;background:#FFFFFF;border:1px solid #E2DCCB;border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:20px;box-shadow:0 1px 2px rgba(14,26,43,0.06),0 12px 32px rgba(14,26,43,0.06)">
+<div style="display:flex;gap:16px;align-items:baseline"><span style="flex:none;min-width:30px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#0B6B49">01</span><span style="font-size:17px;line-height:1.6">Exercises for every chapter, from easy to exam level</span></div>
+<div style="display:flex;gap:16px;align-items:baseline"><span style="flex:none;min-width:30px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#0B6B49">02</span><span style="font-size:17px;line-height:1.6">Full step-by-step corrections</span></div>
+<div style="display:flex;gap:16px;align-items:baseline"><span style="flex:none;min-width:30px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#0B6B49">03</span><span style="font-size:17px;line-height:1.6">Past papers with worked solutions</span></div>
+<div style="display:flex;gap:16px;align-items:baseline"><span style="flex:none;min-width:30px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#0B6B49">04</span><span style="font-size:17px;line-height:1.6">Mock exams with marking guides</span></div>
+<a href="https://wa.me/237688240275?text=Hello%2C%20I%20want%20the%20exercises%20and%20corrections" style="margin-top:12px;display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;background:#0E1A2B;color:#FFFFFF;font-size:16px;font-weight:600;border-radius:10px;text-decoration:none">Get the exercises</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ROOM: Quiz -->
+<section data-view="quiz" hidden>
+<div style="padding:64px 32px 96px">
+<div style="max-width:640px;margin:0 auto">
+<p style="margin:0;font-size:20px;line-height:1.65;color:#2B3948;text-wrap:pretty">Fill in the form and send it on WhatsApp. We confirm your place and send you the quiz rules and date as soon as they are set.</p>
+<div style="margin-top:40px;background:#FFFFFF;border:1px solid #E2DCCB;border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:28px;box-shadow:0 1px 2px rgba(14,26,43,0.06),0 12px 32px rgba(14,26,43,0.06)">
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="qname" style="font-weight:600;font-size:16px;line-height:1.4">Your full name</label>
+<input id="qname" type="text" oninput="App.setName(event)" placeholder="Type your name" style="min-height:52px;box-sizing:border-box;width:100%;padding:0 16px;border:1px solid #8A94A0;border-radius:10px;font-size:17px;font-family:inherit;background:#FFFFFF;color:#14202E">
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-weight:600;font-size:16px;line-height:1.4">Your level</span>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<button type="button" id="btnO" onclick="App.pickO()">O Level</button>
+<button type="button" id="btnA" onclick="App.pickA()">A Level</button>
+</div>
+</div>
+<div id="quizsubj" hidden>
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-weight:600;font-size:16px;line-height:1.4">Choose your subject</span>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<div id="list-subjects" style="display:contents"></div>
+</div>
+</div>
+</div>
+<a id="quizLink" href="#" style="display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;background:#0B6B49;color:#FFFFFF;font-size:16px;font-weight:600;border-radius:10px;text-decoration:none">Send my registration on WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ROOM: Battle -->
+<section data-view="battle" hidden>
+<div style="background:#0E1A2B;color:#FFFFFF;padding:64px 32px 96px;min-height:70vh">
+<div style="max-width:1120px;margin:0 auto">
+<p style="margin:0;color:#C9D3DE;font-size:20px;line-height:1.65;max-width:640px;text-wrap:pretty">Take the contest, score high and see your name in the Top 5 of your level. O Level and A Level are ranked separately.</p>
+<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 280px;min-width:0;border:1px solid #2A3E58;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.3;color:#F2B01E">1. Register</div><div style="margin-top:6px;color:#C9D3DE;font-size:16px;line-height:1.65">Sign up in the Quiz room.</div></div>
+<div style="flex:1 1 280px;min-width:0;border:1px solid #2A3E58;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.3;color:#F2B01E">2. Compete</div><div style="margin-top:6px;color:#C9D3DE;font-size:16px;line-height:1.65">Take the contest. The date is announced soon.</div></div>
+<div style="flex:1 1 280px;min-width:0;border:1px solid #2A3E58;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.3;color:#F2B01E">3. Get ranked</div><div style="margin-top:6px;color:#C9D3DE;font-size:16px;line-height:1.65">The best 5 of each level join the board. The prize is announced soon.</div></div>
+</div>
+<div style="margin-top:48px;display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 400px;min-width:0;background:#16263B;border-radius:20px;padding:32px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-0.01em">Top 5 · O Level</div>
+<div style="margin-top:24px;display:flex;flex-direction:column;gap:12px">
+<div id="list-boardO" style="display:contents"></div>
+</div>
+</div>
+<div style="flex:1 1 400px;min-width:0;background:#16263B;border-radius:20px;padding:32px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-0.01em">Top 5 · A Level</div>
+<div style="margin-top:24px;display:flex;flex-direction:column;gap:12px">
+<div id="list-boardA" style="display:contents"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ROOM: Assistant -->
+<section data-view="assistant" hidden>
+<div style="padding:40px 32px 56px">
+<div style="max-width:720px;margin:0 auto;background:#FFFFFF;border:1px solid #E2DCCB;border-radius:20px;height:600px;max-height:calc(100vh - 230px);min-height:400px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 1px 2px rgba(14,26,43,0.06),0 12px 32px rgba(14,26,43,0.06)">
+<div style="background:#0E1A2B;color:#FFFFFF;padding:18px 24px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.3">GCE Success assistant</div><div style="font-size:14px;color:#C9D3DE;line-height:1.5">Quick answers about the platform</div></div>
+<div style="flex:1;min-height:0;overflow-y:auto;padding:20px;display:flex;flex-direction:column-reverse;gap:12px">
+<div id="list-shown" style="display:contents"></div>
+</div>
+<div style="padding:8px 20px 0;display:flex;flex-wrap:wrap;gap:8px">
+<div id="list-topics" style="display:contents"></div>
+</div>
+<form onsubmit="App.send(event)" style="display:flex;gap:8px;padding:14px 20px;align-items:center">
+<label for="chatq" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Your question</label>
+<input id="chatq" type="text" oninput="App.setInput(event)" placeholder="Type your question" style="flex:1;min-width:0;min-height:48px;box-sizing:border-box;padding:0 14px;border:1px solid #8A94A0;border-radius:10px;font-size:16px;font-family:inherit;color:#14202E;background:#FFFFFF">
+<button type="submit" style="min-height:48px;padding:0 20px;border:0;border-radius:10px;background:#0B6B49;color:#FFFFFF;font-weight:600;font-family:inherit;font-size:16px;cursor:pointer">Send</button>
+</form>
+<a href="https://wa.me/237688240275?text=Hello%2C%20I%20have%20a%20question" style="display:block;text-align:center;padding:0 20px 16px;font-size:14px">Need a person? Chat on WhatsApp</a>
+</div>
+</div>
+</section>
+
+<!-- Ask button -->
+<div id="askwrap">
+<button type="button" onclick="App.goAssistant()" aria-label="Open the question assistant" style="position:fixed;right:20px;bottom:20px;z-index:50;min-height:56px;padding:0 26px;border:0;border-radius:999px;background:#F2B01E;color:#14202E;font-family:inherit;font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 8px 24px rgba(14,26,43,0.35)">Ask us</button>
+</div>
+
+</div>
+
+<script>
+/* =====================================================================
+   SETTINGS: change your numbers, prices, subjects and leaderboard here.
+   You do not need to touch anything else for normal updates.
+   ===================================================================== */
+const CONFIG = {
+  whatsapp: '237688240275',          // digits only, with country code, used in all WhatsApp links
+  waDisplay: '+237 688 24 02 75',    // how the WhatsApp number is shown on screen
+  momo: '676 06 14 83',              // MTN MoMo number shown on screen
+  om: '688 24 02 75',                // Orange Money number shown on screen
+  price: '10,000',                   // yearly price of O Level Pass and A Level Pass (FCFA)
+  guidePrice: '1,500',               // price of the single guide (FCFA)
+
+  // Subjects shown to students. Add, remove or rename freely.
+  subjects: {
+    O: ['Accounting', 'Additional Mathematics', 'Biology', 'Chemistry', 'Citizenship Education', 'Commerce', 'Computer Science', 'Economics', 'English Language', 'Food and Nutrition', 'French', 'Geography', 'Geology', 'History', 'Human Biology', 'Literature in English', 'Logic', 'Mathematics', 'Physics', 'Religious Studies', 'Special Bilingual Education French'],
+    A: ['Accounting', 'Biology', 'Chemistry', 'Computer Science', 'Economics', 'English Language', 'Food Science and Nutrition', 'French', 'Further Mathematics', 'Geography', 'Geology', 'History', 'Information and Communication Technology', 'Literature in English', 'Philosophy', 'Physics', 'Pure Mathematics with Mechanics', 'Pure Mathematics with Statistics', 'Religious Studies', 'Special Bilingual Education French']
+  },
+
+  // Battle for the Best: after the contest, replace the placeholders with the real names and scores.
+  board: {
+    O: [
+      { name: '[Student name]', score: '[Score]' },
+      { name: '[Student name]', score: '[Score]' },
+      { name: '[Student name]', score: '[Score]' },
+      { name: '[Student name]', score: '[Score]' },
+      { name: '[Student name]', score: '[Score]' }
+    ],
+    A: [
+      { name: '[Student name]', score: '[Score]' },
+      { name: '[Student name]', score: '[Score]' },
+      { name: '[Student name]', score: '[Score]' },
+      { name: '[Student name]', score: '[Score]' },
+      { name: '[Student name]', score: '[Score]' }
+    ]
+  }
+};
+
+/* =====================================================================
+   APP LOGIC (you normally do not need to edit below this line)
+   ===================================================================== */
+const TITLES = { plans: 'Plans and how to join', live: 'Live classes', pdf: 'PDF courses', exercises: 'Exercises and corrections', quiz: 'Quiz sign-up', battle: 'Battle for the Best', assistant: 'Assistant' };
+const TILES = [
+  { tag: 'PLANS', title: 'Plans and how to join', desc: 'O Level Pass, A Level Pass, prices and Mobile Money steps.', view: 'plans' },
+  { tag: 'LIVE CLASSES', title: 'Reserve your seat', desc: 'Weekly live sessions with your teacher.', view: 'live' },
+  { tag: 'PDF COURSES', title: 'Complete notes', desc: 'Chapter by chapter, with worked examples.', view: 'pdf' },
+  { tag: 'EXERCISES', title: 'Exercises and corrections', desc: 'Practise, then check each step of the solution.', view: 'exercises' },
+  { tag: 'QUIZ', title: 'Quiz sign-up', desc: 'Register for the next quiz in two taps.', view: 'quiz' },
+  { tag: 'CONTEST', title: 'Battle for the Best', desc: 'The Top 5 of the O Level and of the A Level.', view: 'battle' },
+  { tag: 'ASSISTANT', title: 'Ask a question', desc: 'Quick answers about prices, payment and classes.', view: 'assistant' }
+];
+const TOPICS = ['Prices', 'How to pay', 'How to join', 'Live classes', 'Quiz', 'Battle for the Best'];
+
+const App = {
+  state: { view: 'home', from: 'home', level: '', subject: '', plevel: '', name: '', input: '', msgs: [{ who: 'bot', text: 'Hi! I can answer questions about the plans, payment, live classes, the quiz and the contest. Pick a topic or type your question.' }] },
+
+  $(id) { return document.getElementById(id); },
+  wa(text) { return 'https://wa.me/' + CONFIG.whatsapp + (text ? '?text=' + encodeURIComponent(text) : ''); },
+  chip(on) {
+    return 'min-height:48px;padding:0 20px;border-radius:10px;font-size:16px;font-weight:600;font-family:inherit;cursor:pointer;border:2px solid ' + (on ? '#0B6B49' : '#8A94A0') + ';background:' + (on ? '#0B6B49' : '#FFFFFF') + ';color:' + (on ? '#FFFFFF' : '#14202E');
+  },
+
+  /* ---------- navigation ---------- */
+  go(v) {
+    const target = v === 'home' ? '' : v;
+    if (location.hash.slice(1) === target) this.show(v); else location.hash = target;
+  },
+  goHome() { this.go('home'); },
+  goPlans() { this.go('plans'); },
+  goAssistant() { this.go('assistant'); },
+  goBack() { this.go(this.state.view === 'assistant' ? (this.state.from || 'home') : 'home'); },
+  show(v) {
+    if (v !== 'home' && !TITLES[v]) v = 'home';
+    const st = this.state;
+    if (v === 'assistant' && st.view !== 'assistant') st.from = st.view;
+    st.view = v;
+    document.querySelectorAll('[data-view]').forEach((el) => { el.hidden = el.getAttribute('data-view') !== v; });
+    this.$('roombar').hidden = v === 'home';
+    this.$('askwrap').hidden = v === 'assistant';
+    this.$('roomTitle').textContent = TITLES[v] || '';
+    try { window.scrollTo(0, 0); } catch (e) {}
+  },
+
+  /* ---------- quiz ---------- */
+  pickO() { this.state.level = 'O'; this.state.subject = ''; this.renderQuiz(); },
+  pickA() { this.state.level = 'A'; this.state.subject = ''; this.renderQuiz(); },
+  setName(e) { this.state.name = e.target.value; this.renderQuizLink(); },
+  renderQuizLink() {
+    const st = this.state;
+    const lv = st.level === 'O' ? 'O Level' : (st.level === 'A' ? 'A Level' : '[level]');
+    const msg = 'Hello, I want to register for the quiz. Name: ' + (st.name || '[my name]') + '. Level: ' + lv + '. Subject: ' + (st.subject || '[subject]') + '.';
+    this.$('quizLink').href = this.wa(msg);
+  },
+  renderQuiz() {
+    const st = this.state;
+    this.$('btnO').style.cssText = this.chip(st.level === 'O');
+    this.$('btnA').style.cssText = this.chip(st.level === 'A');
+    this.$('quizsubj').hidden = !st.level;
+    const box = this.$('list-subjects');
+    box.innerHTML = '';
+    (CONFIG.subjects[st.level] || []).forEach((label) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = label;
+      b.style.cssText = this.chip(st.subject === label);
+      b.onclick = () => { st.subject = label; this.renderQuiz(); };
+      box.appendChild(b);
+    });
+    this.renderQuizLink();
+  },
+
+  /* ---------- PDF courses ---------- */
+  pdfO() { this.state.plevel = 'O'; this.renderPdf(); },
+  pdfA() { this.state.plevel = 'A'; this.renderPdf(); },
+  renderPdf() {
+    const st = this.state;
+    const name = st.plevel === 'O' ? 'O Level' : 'A Level';
+    this.$('pbtnO').style.cssText = this.chip(st.plevel === 'O');
+    this.$('pbtnA').style.cssText = this.chip(st.plevel === 'A');
+    this.$('pdfsubj').hidden = !st.plevel;
+    this.$('pdfLevelName').textContent = name.toUpperCase();
+    const box = this.$('list-pdfSubjects');
+    box.innerHTML = '';
+    (CONFIG.subjects[st.plevel] || []).forEach((label) => {
+      const a = document.createElement('a');
+      a.textContent = label;
+      a.href = this.wa('Hello, I want the PDF courses for ' + label + ' (' + name + ').');
+      a.style.cssText = 'display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:#FFFFFF;border:1px solid #CFC8B4;border-radius:10px;color:#1D2A38;font-size:16px;font-weight:500;text-decoration:none';
+      box.appendChild(a);
+    });
+  },
+
+  /* ---------- home tiles and leaderboards ---------- */
+  renderTiles() {
+    const box = this.$('list-tiles');
+    TILES.forEach((t) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.onclick = () => this.go(t.view);
+      b.style.cssText = 'flex:1 1 320px;min-width:0;text-align:left;font-family:inherit;color:#1D2A38;background:#FFFFFF;border:1px solid #E2DCCB;border-radius:20px;padding:32px;cursor:pointer;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 2px rgba(14,26,43,0.06),0 12px 32px rgba(14,26,43,0.06)';
+      const parts = [
+        ['font-size:13px;font-weight:600;letter-spacing:0.14em;line-height:1.4;color:#0B6B49', t.tag],
+        ["font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;line-height:1.25;letter-spacing:-0.01em", t.title],
+        ['color:#51606F;font-size:16px;line-height:1.65', t.desc],
+        ['margin-top:8px;font-weight:600;font-size:15px;color:#0B6B49', 'Open →']
+      ];
+      parts.forEach(([css, text]) => { const s = document.createElement('span'); s.style.cssText = css; s.textContent = text; b.appendChild(s); });
+      box.appendChild(b);
+    });
+  },
+  renderBoard(level) {
+    const box = this.$('list-board' + level);
+    box.innerHTML = '';
+    CONFIG.board[level].slice(0, 5).forEach((r, i) => {
+      const row = document.createElement('div');
+      row.style.cssText = 'display:flex;gap:16px;align-items:center;background:#0E1A2B;border-radius:12px;padding:14px 18px';
+      const rank = document.createElement('span');
+      rank.style.cssText = "font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;color:#F2B01E;min-width:28px";
+      rank.textContent = i + 1;
+      const nm = document.createElement('span');
+      nm.style.cssText = 'flex:1;min-width:0;color:#E4EAF0;font-size:16px';
+      nm.textContent = r.name;
+      const sc = document.createElement('span');
+      sc.style.cssText = 'color:#C9D3DE;font-size:16px';
+      sc.textContent = r.score;
+      row.append(rank, nm, sc);
+      box.appendChild(row);
+    });
+  },
+
+  /* ---------- assistant ---------- */
+  reply(q) {
+    const t = q.toLowerCase();
+    const has = (...w) => w.some((x) => t.includes(x));
+    if (has('pay', 'momo', 'orange', 'mobile money')) return 'Pay by MTN MoMo to ' + CONFIG.momo + ' or by Orange Money to ' + CONFIG.om + '. Then send the receipt on WhatsApp (' + CONFIG.waDisplay + ') and you will be added to your class group.';
+    if (has('price', 'cost', 'how much', 'fee', 'cheap')) return 'O Level Pass and A Level Pass are ' + CONFIG.price + ' FCFA per year each. The Physics Mechanics guide (O Level, 20 pages) is ' + CONFIG.guidePrice + ' FCFA.';
+    if (has('join', 'register', 'sign up', 'subscribe', 'start', 'enrol')) return '1. Choose your plan. 2. Pay by Mobile Money. 3. Send the receipt on WhatsApp. You are then added to your class group and receive your first PDFs.';
+    if (has('live', 'class', 'zoom', 'seat', 'schedule')) return 'Live classes are weekly sessions with your teacher. The schedule is announced soon. Message us on WhatsApp to be told first.';
+    if (has('pdf', 'note', 'course', 'lesson')) return 'You get complete PDF notes chapter by chapter, with worked examples, for the O Level and A Level subjects. Open the PDF courses room, choose your level and tap your subject.';
+    if (has('exercise', 'correction', 'corrig', 'past paper', 'solution', 'mock')) return 'Every chapter has exercises from easy to exam level, with full step-by-step corrections. You also get past papers with solutions and mock exams.';
+    if (has('quiz')) return 'To enter the quiz, open the Quiz room, fill in the form and send it on WhatsApp. The date is announced soon.';
+    if (has('battle', 'contest', 'competition', 'top 5', 'prize', 'win', 'rank')) return 'Battle for the Best is a contest. The 5 best students of the O Level and the 5 best of the A Level are placed on the board. The date and the prize are announced soon.';
+    if (has('subject', 'physics', 'math', 'computer', 'ict', 'level', 'form')) return 'We cover all GCE O Level and A Level subjects. Open the PDF courses room, choose your level and you will see the full list.';
+    if (has('how long', 'access', 'valid', 'expire', 'year')) return 'One payment gives you access for the whole school year 2026-2027.';
+    if (has('sample', 'free', 'trial', 'preview')) return 'Yes, ask on WhatsApp and we will send you a free sample chapter.';
+    if (/\b(hello|hi|hey|bonjour)\b/.test(t)) return 'Hello! What would you like to know?';
+    return 'I cannot answer that one yet. Please ask on WhatsApp (' + CONFIG.waDisplay + ') and your teacher will reply.';
+  },
+  setInput(e) { this.state.input = e.target.value; },
+  send(e) { e.preventDefault(); this.ask(this.state.input); },
+  ask(q) {
+    const text = (q || '').trim();
+    if (!text) return;
+    this.state.msgs.push({ who: 'user', text }, { who: 'bot', text: this.reply(text) });
+    this.state.input = '';
+    this.$('chatq').value = '';
+    this.renderChat();
+  },
+  renderChat() {
+    const box = this.$('list-shown');
+    box.innerHTML = '';
+    this.state.msgs.slice().reverse().forEach((m) => {
+      const d = document.createElement('div');
+      d.textContent = m.text;
+      d.style.cssText = 'max-width:85%;padding:12px 16px;border-radius:14px;font-size:16px;line-height:1.55;white-space:pre-line;' + (m.who === 'user' ? 'align-self:flex-end;background:#0B6B49;color:#FFFFFF' : 'align-self:flex-start;background:#EDE8D8;color:#1D2A38');
+      box.appendChild(d);
+    });
+  },
+  renderTopics() {
+    const box = this.$('list-topics');
+    TOPICS.forEach((label) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = label;
+      b.onclick = () => this.ask(label);
+      b.style.cssText = 'min-height:38px;padding:0 14px;border:1px solid #8A94A0;border-radius:999px;background:#FFFFFF;color:#14202E;font-family:inherit;font-size:14px;cursor:pointer';
+      box.appendChild(b);
+    });
+  },
+
+  /* ---------- start ---------- */
+  init() {
+    document.querySelectorAll('[data-cfg]').forEach((el) => { el.textContent = CONFIG[el.getAttribute('data-cfg')]; });
+    document.querySelectorAll('a[href*="wa.me/"]').forEach((a) => { a.href = a.getAttribute('href').replace(/wa\.me\/\d+/, 'wa.me/' + CONFIG.whatsapp); });
+    this.renderTiles(); this.renderBoard('O'); this.renderBoard('A'); this.renderTopics(); this.renderChat(); this.renderQuiz(); this.renderPdf();
+    window.addEventListener('hashchange', () => this.show(location.hash.slice(1) || 'home'));
+    this.show(location.hash.slice(1) || 'home');
+  }
+};
+App.init();
+</script>
+</body>
+</html>
