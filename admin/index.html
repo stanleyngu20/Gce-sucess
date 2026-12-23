@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>GCE Success Admin — Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0E1A2B;--gold:#F2B01E;--cream:#F6F3EA;--green:#0B6B49;--ink:#1D2A38;--muted:#687586;--line:#E2DCCB}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+    .top{background:var(--navy);padding:18px 24px;color:#fff}
+    .top-inner{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font:700 23px "Space Grotesk",sans-serif;letter-spacing:-.5px}.brand span{color:var(--gold)}
+    .preview{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--gold);border:1px solid #72551a;border-radius:999px;padding:7px 11px}
+    main{max-width:1100px;margin:0 auto;padding:54px 22px}
+    .intro{max-width:660px;margin:0 auto 30px;text-align:center}
+    .eyebrow{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.16em}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif}
+    h1{font-size:clamp(30px,5vw,42px);line-height:1.12;margin:12px 0}
+    .sub{color:var(--muted);line-height:1.65;margin:0}
+    .layout{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+    .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 10px 30px #0e1a2b0b}
+    .card.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+    h2{font-size:23px;margin:0 0 8px}
+    .hint{font-size:14px;color:var(--muted);line-height:1.6;margin:0 0 22px}
+    .dark .hint{color:#C9D3DE}
+    label{display:block;font-size:13px;font-weight:700;margin:16px 0 7px}
+    input{width:100%;min-height:48px;border:1px solid #D7DDE4;border-radius:9px;padding:0 13px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+    input:focus{outline:3px solid #F2B01E55;border-color:var(--gold)}
+    button{width:100%;min-height:50px;margin-top:20px;border:0;border-radius:9px;background:var(--gold);color:var(--navy);font:700 15px Inter,sans-serif;cursor:pointer}
+    button:hover{filter:brightness(.97)}
+    .notice{margin-top:16px;background:#FFF6DE;border:1px solid #EBD69B;color:#61490F;padding:13px 14px;border-radius:10px;font-size:13px;line-height:1.55}
+    .features{display:grid;gap:16px;margin-top:22px}
+    .feature{display:flex;gap:13px;align-items:flex-start}
+    .icon{width:36px;height:36px;border-radius:10px;background:#20334D;display:grid;place-items:center;color:var(--gold);font-weight:700;flex:none}
+    .feature strong{display:block;font-size:14px;margin:1px 0 4px}
+    .feature span{display:block;font-size:13px;line-height:1.5;color:#C9D3DE}
+    .foot{text-align:center;color:var(--muted);font-size:12px;margin:26px 0 0}
+    @media(max-width:720px){main{padding:38px 16px}.layout{grid-template-columns:1fr}.card{padding:23px}.top{padding:16px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">GCE <span>Success</span></div>
+      <div class="preview">ADMIN · PREVIEW</div>
+    </div>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="eyebrow">PRIVATE ADMINISTRATION</div>
+      <h1>Welcome to your admin space</h1>
+      <p class="sub">Manage students, payment requests, subscriptions and learning resources from one place.</p>
+    </section>
+
+    <section class="layout">
+      <div class="card">
+        <h2>Admin sign in</h2>
+        <p class="hint">This is the visual prototype of the login page. Authentication will be connected in a later step.</p>
+        <form id="previewForm">
+          <label for="email">Admin email</label>
+          <input id="email" type="email" placeholder="you@example.com" autocomplete="off">
+          <label for="password">Password</label>
+          <input id="password" type="password" placeholder="Authentication not connected" autocomplete="new-password">
+          <button type="submit">Preview sign-in</button>
+        </form>
+        <div class="notice"><strong>Preview only:</strong> Do not enter a real password. This page does not authenticate users, save credentials or grant access to student data.</div>
+      </div>
+
+      <div class="card dark">
+        <h2>Your control centre</h2>
+        <p class="hint">The dashboard will be built after we connect secure administrator authentication.</p>
+        <div class="features">
+          <div class="feature"><div class="icon">01</div><div><strong>Students</strong><span>View student accounts and learning activity.</span></div></div>
+          <div class="feature"><div class="icon">02</div><div><strong>Payment requests</strong><span>Review Mobile Money payments and approve them manually.</span></div></div>
+          <div class="feature"><div class="icon">03</div><div><strong>Subscriptions</strong><span>Activate, review and manage student access.</span></div></div>
+          <div class="feature"><div class="icon">04</div><div><strong>Learning resources</strong><span>Organise PDFs and free-resource access.</span></div></div>
+          <div class="feature"><div class="icon">05</div><div><strong>Notifications</strong><span>Prepare announcements and study reminders.</span></div></div>
+        </div>
+      </div>
+    </section>
+    <p class="foot">GCE Success · Administration prototype · 2026–2027</p>
+  </main>
+  <script>
+    document.getElementById("previewForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("This is only a design preview. Secure admin sign-in has not been connected yet. No information was sent or saved.");
+    });
+  </script>
+</body>
+</html>
